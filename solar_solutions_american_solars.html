@@ -1,0 +1,296 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Solar Solutions — AMERICAN SOLARS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#1E6BFF',
+        'metallic-silver': '#C0C7D1',
+        'flag-red': '#B22234',
+        'midnight-navy': '#0A1628',
+        'pure-white': '#FFFFFF',
+        'success': '#137333',
+        'on-success': '#FFFFFF',
+        'warning': '#B06000',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#0A1628',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162642',
+        'light-on-primary-container': '#D7E3FC',
+        'light-secondary': '#B22234',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD9',
+        'light-on-secondary-container': '#680014',
+        'light-tertiary': '#0054D7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBE1FF',
+        'light-on-tertiary-container': '#001849',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EBF0F8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F7FB',
+        'light-surface-container': '#EBF0F8',
+        'light-surface-container-high': '#DFE7F4',
+        'light-surface-container-highest': '#D4DFEF',
+        'light-on-surface': '#0A1628',
+        'light-on-surface-variant': '#454E5E',
+        'light-outline': '#757E8E',
+        'light-outline-variant': '#D0D7E2',
+        'dark-primary': '#D7E3FC',
+        'dark-on-primary': '#0A1628',
+        'dark-primary-container': '#162642',
+        'dark-on-primary-container': '#D7E3FC',
+        'dark-secondary': '#FF888B',
+        'dark-on-secondary': '#400009',
+        'dark-secondary-container': '#920121',
+        'dark-on-secondary-container': '#FFDAD9',
+        'dark-tertiary': '#8AA8FF',
+        'dark-on-tertiary': '#001849',
+        'dark-tertiary-container': '#002B75',
+        'dark-on-tertiary-container': '#DBE1FF',
+        'dark-surface': '#07111E',
+        'dark-surface-dim': '#050B14',
+        'dark-surface-bright': '#192944',
+        'dark-surface-container-lowest': '#050B14',
+        'dark-surface-container-low': '#0A1628',
+        'dark-surface-container': '#101D33',
+        'dark-surface-container-high': '#192944',
+        'dark-surface-container-highest': '#233554',
+        'dark-on-surface': '#F4F7FB',
+        'dark-on-surface-variant': '#C0C7D1',
+        'dark-outline': '#8F98A8',
+        'dark-outline-variant': '#27354D',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'hero-pan': '1800ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-pan': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'hero-pan': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 bg-light-surface/95 border-b border-light-outline-variant backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20 gap-4">
+          <a href="../home/Home.html" class="flex items-center gap-3 shrink-0 rounded-sm">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="4" fill="#0A1628"></rect>
+              <path d="M8 25H32" stroke="#B22234" stroke-width="2.5"></path>
+              <path d="M10 29H30" stroke="#FFFFFF" stroke-width="2"></path>
+              <path d="M13 33H27" stroke="#1E6BFF" stroke-width="2"></path>
+              <circle cx="20" cy="17" r="6" fill="#FFFFFF"></circle>
+            </svg>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md tracking-wider text-light-on-surface uppercase leading-none">AMERICAN SOLARS</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tracking-widest uppercase mt-0.5">Solar Technology</span>
+            </div>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 xl:gap-6">
+            <a href="../home/Home.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Home</span></a>
+            <a href="../about/AboutUs.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">About Us</span></a>
+            <a href="../technology/Technology.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Technology</span></a>
+            <a href="../products/Products.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Products</span></a>
+            <a href="../solutions/Solutions.html" aria-current="page" class="font-label text-label-md uppercase text-light-tertiary border-b-2 border-light-tertiary py-1"><span data-design-text-token="label-md">Solutions</span></a>
+            <a href="../resources/Resources.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Resources</span></a>
+            <a href="../contact/Contact.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Contact</span></a>
+          </nav>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="../contact/Contact.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-sm bg-light-secondary text-light-on-secondary hover:opacity-90 uppercase tracking-wider">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Get a Quote</span>
+            </a>
+            <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface px-4 py-6 space-y-2">
+        <a href="../home/Home.html" class="block px-3 py-2.5 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg uppercase text-light-on-surface">Home</a>
+        <a href="../solutions/Solutions.html" class="block px-3 py-2.5 rounded-sm bg-light-surface-container-low font-label text-label-lg uppercase text-light-tertiary">Solutions</a>
+        <a href="../contact/Contact.html" class="block px-3 py-2.5 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg uppercase text-light-on-surface">Contact</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-midnight-navy text-pure-white py-20 border-b border-pure-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dark-tertiary">Integrated Clean Energy Systems</span>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg uppercase text-pure-white">SOLAR SOLUTIONS</h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-metallic-silver max-w-2xl">
+            Engineered solar architectures for residential estates, commercial campuses, industrial facilities, agricultural irrigation, and off-grid energy independence.
+          </p>
+        </div>
+      </section>
+
+      <!-- 1. RESIDENTIAL & 2. COMMERCIAL -->
+      <section id="residential" class="py-16 bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-10">
+          <article class="flex flex-col justify-between border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-low">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAWDufRS3QGm6Ab6yLeDSok-7zdYFGSqcN3VsRBZlorczm7uivT7FDDOGvg3h7FkBBFy7E9lENz-K9LOEpp4o_y0ncZbHK-a8oPtam48Y7hjM1vv3TU1UoOuZO6FIMxtanevx3r48ggB1z3KvuqNISE6nLFbjMSZQ_aN91UKPVBajR_AodzcBtluWfca2_Pt7ptPp6cQQo-bV2uVKwBi8f96BLZSMpfr8iPVi3HxFwT0197MqbgWi4XX7pLM2WphQ" alt="Residential all-black solar roof installation" class="w-full h-64 object-cover">
+              <div class="p-6 space-y-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-tertiary">01 · Residential Solar</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">Architectural Home Energy</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">All-black N-Type modules paired with hybrid inverters and lithium battery storage for seamless whole-home backup and EV charging.</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface"><strong>Recommended:</strong> All-Black Solar Modules + Hybrid Inverter + Residential ESS</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <a href="../contact/Contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase">Request Residential Quote</a>
+            </div>
+          </article>
+
+          <article id="commercial" class="flex flex-col justify-between border border-light-outline-variant rounded-md overflow-hidden bg-light-surface-container-low">
+            <div>
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFg4XU9TpDrzPIS40ZvHEFxxOEvPPBwi9caZGMYjUgEhsvUsZn26VXGk6s-vnJen8R24UiUPFuCliLnGwvrhJF2QFIYeZahdSlPWPKXYL5TyUyKi2r9qQMCj_pBL1j8WpTru-kBfkN9ngw5NWp2tjWOSxkfSyZDDbFW4eR2vzl115EgOiQH_1GalSf-b7jRaI1C1bqiW4qnsLtjffRpC_eRZVygJ0g0yEr7b3GkJqF7lBG_kJ-4wP4DyZpLwPh" alt="Commercial rooftop solar array" class="w-full h-64 object-cover">
+              <div class="p-6 space-y-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-tertiary">02 · Commercial Solar</span>
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">Enterprise Rooftop &amp; Carports</h2>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">High-wattage bifacial arrays engineered to offset daytime commercial peak loads across offices, retail centers, and warehouses.</p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface"><strong>Recommended:</strong> Bifacial N-Type Modules + On-Grid String Inverters</p>
+              </div>
+            </div>
+            <div class="p-6 pt-0">
+              <a href="../contact/Contact.html" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase">Request Commercial Quote</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 3. INDUSTRIAL, 4. AGRICULTURAL, 5. TUBE WELLS, 6. OFF-GRID -->
+      <section id="industrial" class="py-16 bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+          <article class="p-8 bg-light-surface border border-light-outline-variant rounded-md space-y-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary">03 · Industrial Solar</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">Heavy Manufacturing &amp; Microgrids</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">High-capacity photovoltaic arrays integrated with commercial energy storage for continuous industrial power stability.</p>
+            <a href="../contact/Contact.html" class="inline-flex items-center gap-2 font-label text-label-md uppercase text-light-tertiary hover:underline">Inquire for Industrial Systems →</a>
+          </article>
+
+          <article id="agricultural" class="p-8 bg-light-surface border border-light-outline-variant rounded-md space-y-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary">04 · Agricultural Solar</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">Farm &amp; Irrigation Autonomy</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Dedicated solar power for barns, cold storage, and automated agricultural irrigation infrastructure.</p>
+            <a href="../contact/Contact.html" class="inline-flex items-center gap-2 font-label text-label-md uppercase text-light-tertiary hover:underline">Inquire for Agricultural Systems →</a>
+          </article>
+
+          <article class="p-8 bg-light-surface border border-light-outline-variant rounded-md space-y-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary">05 · Solar Tube Wells</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">DC &amp; Submersible Pumping</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">High-efficiency MPPT solar pumping controllers paired with stainless steel submersible pumps for reliable deep-well water delivery.</p>
+            <a href="../contact/Contact.html" class="inline-flex items-center gap-2 font-label text-label-md uppercase text-light-tertiary hover:underline">Inquire for Tube Well Systems →</a>
+          </article>
+
+          <article id="offgrid" class="p-8 bg-light-surface border border-light-outline-variant rounded-md space-y-4">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase text-light-secondary">06 · Off-Grid Solar Systems</span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface uppercase">Remote &amp; Independent Power</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Standalone solar + LFP battery systems engineered for remote sites, rural facilities, and resilient off-grid living.</p>
+            <a href="../contact/Contact.html" class="inline-flex items-center gap-2 font-label text-label-md uppercase text-light-tertiary hover:underline">Inquire for Off-Grid Systems →</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-midnight-navy text-pure-white border-t border-pure-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span data-design-text-token="title-md" class="font-headline text-title-md uppercase tracking-wider text-pure-white">AMERICAN SOLARS</span>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-metallic-silver">© 2026 AMERICAN SOLARS. ALL RIGHTS RESERVED.</p>
+      </div>
+    </footer>
+  </div>
+  <script>
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-nav-drawer');
+    if (mobileToggle && mobileDrawer) {
+      mobileToggle.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.hasAttribute('hidden');
+        mobileDrawer.toggleAttribute('hidden', isOpen);
+        mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+      });
+    }
+  </script>
+
+
+</body></html>

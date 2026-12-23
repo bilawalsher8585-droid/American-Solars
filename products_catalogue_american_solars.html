@@ -1,0 +1,358 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products Catalogue — AMERICAN SOLARS</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'electric-blue': '#1E6BFF',
+        'metallic-silver': '#C0C7D1',
+        'flag-red': '#B22234',
+        'midnight-navy': '#0A1628',
+        'pure-white': '#FFFFFF',
+        'success': '#137333',
+        'on-success': '#FFFFFF',
+        'warning': '#B06000',
+        'on-warning': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#0A1628',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#162642',
+        'light-on-primary-container': '#D7E3FC',
+        'light-secondary': '#B22234',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDAD9',
+        'light-on-secondary-container': '#680014',
+        'light-tertiary': '#0054D7',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBE1FF',
+        'light-on-tertiary-container': '#001849',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#EBF0F8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F7FB',
+        'light-surface-container': '#EBF0F8',
+        'light-surface-container-high': '#DFE7F4',
+        'light-surface-container-highest': '#D4DFEF',
+        'light-on-surface': '#0A1628',
+        'light-on-surface-variant': '#454E5E',
+        'light-outline': '#757E8E',
+        'light-outline-variant': '#D0D7E2',
+        'dark-primary': '#D7E3FC',
+        'dark-on-primary': '#0A1628',
+        'dark-primary-container': '#162642',
+        'dark-on-primary-container': '#D7E3FC',
+        'dark-secondary': '#FF888B',
+        'dark-on-secondary': '#400009',
+        'dark-secondary-container': '#920121',
+        'dark-on-secondary-container': '#FFDAD9',
+        'dark-tertiary': '#8AA8FF',
+        'dark-on-tertiary': '#001849',
+        'dark-tertiary-container': '#002B75',
+        'dark-on-tertiary-container': '#DBE1FF',
+        'dark-surface': '#07111E',
+        'dark-surface-dim': '#050B14',
+        'dark-surface-bright': '#192944',
+        'dark-surface-container-lowest': '#050B14',
+        'dark-surface-container-low': '#0A1628',
+        'dark-surface-container': '#101D33',
+        'dark-surface-container-high': '#192944',
+        'dark-surface-container-highest': '#233554',
+        'dark-on-surface': '#F4F7FB',
+        'dark-on-surface-variant': '#C0C7D1',
+        'dark-outline': '#8F98A8',
+        'dark-outline-variant': '#27354D',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Wix Madefor Display"', 'sans-serif'],
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-xl': ['64px', { lineHeight: '70px', letterSpacing: '-1.5px', fontWeight: '700' }],
+        'display-xl-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-1px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '420ms',
+        'hero-pan': '1800ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'hero-pan': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'hero-pan': 'ease-out',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 bg-light-surface/95 border-b border-light-outline-variant backdrop-blur-md">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-20 gap-4">
+          <a href="../home/Home.html" class="flex items-center gap-3 shrink-0 rounded-sm">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="40" height="40" rx="4" fill="#0A1628"></rect>
+              <path d="M8 25H32" stroke="#B22234" stroke-width="2.5"></path>
+              <path d="M10 29H30" stroke="#FFFFFF" stroke-width="2"></path>
+              <path d="M13 33H27" stroke="#1E6BFF" stroke-width="2"></path>
+              <circle cx="20" cy="17" r="6" fill="#FFFFFF"></circle>
+            </svg>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-headline text-title-md tracking-wider text-light-on-surface uppercase leading-none">AMERICAN SOLARS</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tracking-widest uppercase mt-0.5">Solar Technology</span>
+            </div>
+          </a>
+
+          <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 xl:gap-6">
+            <a href="../home/Home.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Home</span></a>
+            <a href="../about/AboutUs.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">About Us</span></a>
+            <a href="../technology/Technology.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Technology</span></a>
+            <a href="../products/Products.html" aria-current="page" class="font-label text-label-md uppercase text-light-tertiary border-b-2 border-light-tertiary py-1"><span data-design-text-token="label-md">Products</span></a>
+            <a href="../solutions/Solutions.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Solutions</span></a>
+            <a href="../resources/Resources.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Resources</span></a>
+            <a href="../contact/Contact.html" class="font-label text-label-md uppercase text-light-on-surface hover:text-light-tertiary py-1"><span data-design-text-token="label-md">Contact</span></a>
+          </nav>
+
+          <div class="flex items-center gap-3 shrink-0">
+            <a href="../contact/Contact.html" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-sm bg-light-secondary text-light-on-secondary hover:opacity-90 uppercase tracking-wider">
+              <span data-design-text-token="label-md" class="font-label text-label-md">Get a Quote</span>
+            </a>
+            <button id="mobile-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div id="mobile-nav-drawer" hidden class="lg:hidden border-t border-light-outline-variant bg-light-surface px-4 py-6 space-y-2">
+        <a href="../home/Home.html" class="block px-3 py-2.5 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg uppercase text-light-on-surface">Home</a>
+        <a href="../products/Products.html" class="block px-3 py-2.5 rounded-sm bg-light-surface-container-low font-label text-label-lg uppercase text-light-tertiary">Products</a>
+        <a href="../contact/Contact.html" class="block px-3 py-2.5 rounded-sm hover:bg-light-surface-container-low font-label text-label-lg uppercase text-light-on-surface">Contact</a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- HEADER BANNER -->
+      <section class="bg-midnight-navy text-pure-white py-16 border-b border-pure-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-2xl">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-dark-tertiary">Complete Hardware Portfolio</span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg uppercase text-pure-white">PRODUCT CATALOGUE</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-metallic-silver">
+              Specification placeholders shown until verified engineering datasheets are uploaded.
+            </p>
+          </div>
+          <a href="../flagship-product/FlagshipModule.html" class="inline-flex items-center gap-2 px-5 py-3 rounded-sm bg-electric-blue text-pure-white font-label text-label-md uppercase tracking-wider hover:opacity-90 shrink-0">
+            <span>View Flagship Module</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- INTERACTIVE FILTERS & SEARCH -->
+      <section class="py-8 bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+          <div role="tablist" aria-label="Product categories" class="flex flex-wrap gap-2">
+            <button type="button" data-cat="all" class="cat-tab px-4 py-2 rounded-sm bg-light-primary text-light-on-primary font-label text-label-md uppercase">All Products</button>
+            <button type="button" data-cat="panels" class="cat-tab px-4 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-md uppercase">Solar Panels</button>
+            <button type="button" data-cat="inverters" class="cat-tab px-4 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-md uppercase">Solar Inverters</button>
+            <button type="button" data-cat="storage" class="cat-tab px-4 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-md uppercase">Energy Storage</button>
+            <button type="button" data-cat="agricultural" class="cat-tab px-4 py-2 rounded-sm bg-light-surface border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container font-label text-label-md uppercase">Agricultural</button>
+          </div>
+
+          <div class="relative w-full md:w-72">
+            <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="product-search" type="search" placeholder="Search model or category..." class="w-full pl-10 pr-4 py-2 rounded-sm border border-light-outline-variant bg-light-surface text-light-on-surface text-body-sm focus:border-light-tertiary focus:ring-1 focus:ring-light-tertiary">
+          </div>
+        </div>
+      </section>
+
+      <!-- PRODUCT GRID -->
+      <section class="py-16 bg-light-surface">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Products rendered by JS from structured catalogue data -->
+          </div>
+          <p id="no-products-msg" class="hidden text-center py-12 text-body-lg text-light-on-surface-variant">No matching products found. Try clearing your search filter.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-midnight-navy text-pure-white border-t border-pure-white/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <span data-design-text-token="title-md" class="font-headline text-title-md uppercase tracking-wider text-pure-white">AMERICAN SOLARS</span>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-metallic-silver">© 2026 AMERICAN SOLARS. ALL RIGHTS RESERVED.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script data-stitch-original-script="34511db99f6ee78d===../../images/flagship_module_hero.jpg|||34511db99f6ee78d===../../images/flagship_module_hero.jpg|||dde8d20cedc034fa===../../images/about_solar_installation.jpg|||dde8d20cedc034fa===../../images/about_solar_installation.jpg|||14a4ff04b110ef64===../../images/solutions_residential.jpg|||05afb9837e29f658===../../images/product_inverter.jpg|||05afb9837e29f658===../../images/product_inverter.jpg|||05afb9837e29f658===../../images/product_inverter.jpg|||cb5335022c375432===../../images/product_storage.jpg|||cb5335022c375432===../../images/product_storage.jpg|||cb5335022c375432===../../images/product_storage.jpg|||4a001e7d03372243===../../images/product_water_pump.jpg|||4a001e7d03372243===../../images/product_water_pump.jpg|||81a9bd809521a194===../../images/solutions_agricultural.jpg|||81a9bd809521a194===../../images/solutions_agricultural.jpg">
+    const PRODUCTS = [
+      // Solar Panels
+      { cat: 'panels', name: 'N-Type TOPCon Solar Panel', model: 'AS-NT-500-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDB6lsMwCe-rgUmWbfy9zgj2rON5Wc_eRh5syrCX2Fw-HUUorxL8xhU5AE--VgszfhnTk4eCUueFsZR8x4gSGGfW2RDvgU1BTwPHgr_3BWSdReuyOb9Z1FrRFjKNF2LExih_b5QwcngF1FjRcvd4Z860uq1KCFO-D_hEuiUBwFqNdQfv0uO_8hVdbIj4_KDi8TMi53YOnrMGmaLiOY_RG_PYThcEwoYi5pyrJBoI7mtzxSGhmSLdWpSebuL9sg', detailUrl: '../flagship-product/FlagshipModule.html' },
+      { cat: 'panels', name: 'Monocrystalline Solar Panel', model: 'AS-MC-450-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDB6lsMwCe-rgUmWbfy9zgj2rON5Wc_eRh5syrCX2Fw-HUUorxL8xhU5AE--VgszfhnTk4eCUueFsZR8x4gSGGfW2RDvgU1BTwPHgr_3BWSdReuyOb9Z1FrRFjKNF2LExih_b5QwcngF1FjRcvd4Z860uq1KCFO-D_hEuiUBwFqNdQfv0uO_8hVdbIj4_KDi8TMi53YOnrMGmaLiOY_RG_PYThcEwoYi5pyrJBoI7mtzxSGhmSLdWpSebuL9sg', detailUrl: '../flagship-product/FlagshipModule.html' },
+      { cat: 'panels', name: 'Bifacial Solar Panel', model: 'AS-BF-600-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAoFKgAI1vd-8H473HZ8H0cphZBO5We20_OeZ5l_34hGcV3JE5oGlj0NhqbdPuaFIJ5iPCSXO1GqCZqtte6o55XG3lFdsC985AENkHX4mEf0q-tKMhp7rg4GI9OZ2mg5K2ndZbPLwpPnuRzZShNWgwdyvpyn6DfMGuOw5tw0EgHEXIL9aUxn-VWEJb5N4wwuJCTr79xr09nnOqddpNZjthoFsGXxmct2JtcK0fQRJYAH3Pxo51HD1xlpNjSlPRsUiixsQ', detailUrl: '../flagship-product/FlagshipModule.html' },
+      { cat: 'panels', name: 'High-Wattage Solar Module', model: 'AS-HW-700-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAoFKgAI1vd-8H473HZ8H0cphZBO5We20_OeZ5l_34hGcV3JE5oGlj0NhqbdPuaFIJ5iPCSXO1GqCZqtte6o55XG3lFdsC985AENkHX4mEf0q-tKMhp7rg4GI9OZ2mg5K2ndZbPLwpPnuRzZShNWgwdyvpyn6DfMGuOw5tw0EgHEXIL9aUxn-VWEJb5N4wwuJCTr79xr09nnOqddpNZjthoFsGXxmct2JtcK0fQRJYAH3Pxo51HD1xlpNjSlPRsUiixsQ', detailUrl: '../flagship-product/FlagshipModule.html' },
+      { cat: 'panels', name: 'All-Black Solar Module', model: 'AS-AB-430-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAWDufRS3QGm6Ab6yLeDSok-7zdYFGSqcN3VsRBZlorczm7uivT7FDDOGvg3h7FkBBFy7E9lENz-K9LOEpp4o_y0ncZbHK-a8oPtam48Y7hjM1vv3TU1UoOuZO6FIMxtanevx3r48ggB1z3KvuqNISE6nLFbjMSZQ_aN91UKPVBajR_AodzcBtluWfca2_Pt7ptPp6cQQo-bV2uVKwBi8f96BLZSMpfr8iPVi3HxFwT0197MqbgWi4XX7pLM2WphQ', detailUrl: '../flagship-product/FlagshipModule.html' },
+      // Solar Inverters
+      { cat: 'inverters', name: 'On-Grid Solar Inverter', model: 'AS-INV-OG-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBX_F994p3LjwiomyNuBsVShatTY72fCvuazCeACeLJ1z_Gyl-ilsVyVJB3Na1ZbwWpwQWhCBCt3H_f8ZJaIPNqWx1NYyCS9rZCS6RFOz1AyxhnA5CSNfG-R25Bvec9KUNFBLB6wfgkjqNOUGh9gbnvAJ_QUikwYEQh3AaSUiyH6BQSLctQCQFsO1XZt5DIABUsAvaFImLn4oFhJTAxxfC6NTlhCME9h1RQowQl4HPShWzhVmTFmeB5SQw', detailUrl: '../contact/Contact.html' },
+      { cat: 'inverters', name: 'Hybrid Solar Inverter', model: 'AS-INV-HYB-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBX_F994p3LjwiomyNuBsVShatTY72fCvuazCeACeLJ1z_Gyl-ilsVyVJB3Na1ZbwWpwQWhCBCt3H_f8ZJaIPNqWx1NYyCS9rZCS6RFOz1AyxhnA5CSNfG-R25Bvec9KUNFBLB6wfgkjqNOUGh9gbnvAJ_QUikwYEQh3AaSUiyH6BQSLctQCQFsO1XZt5DIABUsAvaFImLn4oFhJTAxxfC6NTlhCME9h1RQowQl4HPShWzhVmTFmeB5SQw', detailUrl: '../contact/Contact.html' },
+      { cat: 'inverters', name: 'Off-Grid Solar Inverter', model: 'AS-INV-OFF-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBX_F994p3LjwiomyNuBsVShatTY72fCvuazCeACeLJ1z_Gyl-ilsVyVJB3Na1ZbwWpwQWhCBCt3H_f8ZJaIPNqWx1NYyCS9rZCS6RFOz1AyxhnA5CSNfG-R25Bvec9KUNFBLB6wfgkjqNOUGh9gbnvAJ_QUikwYEQh3AaSUiyH6BQSLctQCQFsO1XZt5DIABUsAvaFImLn4oFhJTAxxfC6NTlhCME9h1RQowQl4HPShWzhVmTFmeB5SQw', detailUrl: '../contact/Contact.html' },
+      // Energy Storage
+      { cat: 'storage', name: 'Lithium Battery System', model: 'AS-ESS-LFP-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDyVTlazNWLxISmor6Cc-01XPy3PRkDX3BcM_GEtHAryzhJk7PtiJENw1lRDi_e0OAulQ5KEi5HGoIiKuzjJnC7z9zHDb6rwLkquK8dzNSpASfXP6Jc_Qxd5CbguTg-Y3YZ5_gooEl2sDmd_S9cHSHlrO6DFJ-hGg-W0hQsMLe7bobalSy6mHxKm92MVxfPn0CCrzOjvzk5xTZbD3G2sCuxsnuVGl661IUDE1mRIoCWd2X8KXsQb3QsFg', detailUrl: '../contact/Contact.html' },
+      { cat: 'storage', name: 'Residential Energy Storage', model: 'AS-ESS-RES-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDyVTlazNWLxISmor6Cc-01XPy3PRkDX3BcM_GEtHAryzhJk7PtiJENw1lRDi_e0OAulQ5KEi5HGoIiKuzjJnC7z9zHDb6rwLkquK8dzNSpASfXP6Jc_Qxd5CbguTg-Y3YZ5_gooEl2sDmd_S9cHSHlrO6DFJ-hGg-W0hQsMLe7bobalSy6mHxKm92MVxfPn0CCrzOjvzk5xTZbD3G2sCuxsnuVGl661IUDE1mRIoCWd2X8KXsQb3QsFg', detailUrl: '../contact/Contact.html' },
+      { cat: 'storage', name: 'Commercial Energy Storage', model: 'AS-ESS-COM-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDyVTlazNWLxISmor6Cc-01XPy3PRkDX3BcM_GEtHAryzhJk7PtiJENw1lRDi_e0OAulQ5KEi5HGoIiKuzjJnC7z9zHDb6rwLkquK8dzNSpASfXP6Jc_Qxd5CbguTg-Y3YZ5_gooEl2sDmd_S9cHSHlrO6DFJ-hGg-W0hQsMLe7bobalSy6mHxKm92MVxfPn0CCrzOjvzk5xTZbD3G2sCuxsnuVGl661IUDE1mRIoCWd2X8KXsQb3QsFg', detailUrl: '../contact/Contact.html' },
+      // Agricultural
+      { cat: 'agricultural', name: 'DC Solar Water Pump', model: 'AS-AG-DC-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMiLvAfLgEkqciSQQbUe38VoA8QXmglukHQjX-0Wc7JsaAxvt7clTQK_v5LSdusR6mDqedUS4j-QtYwq7DcYNjP6PtvY6XIqsQDCr_JEBt5mapri38XlJ797YSwKUpnPTrgJ9wdhdDG6Q2IfHDziBou_RVDnk8NVO2prwu2Gudoy7iFRW9vND20JjToqKeb0wZJ8sARvW-X8nu4p2zT6Xcduue2p54tld9NOXxYPrauPEvMy7IbkNzhS8dWg', detailUrl: '../solutions/Solutions.html#agricultural' },
+      { cat: 'agricultural', name: 'Submersible Solar Pump', model: 'AS-AG-SUB-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBMiLvAfLgEkqciSQQbUe38VoA8QXmglukHQjX-0Wc7JsaAxvt7clTQK_v5LSdusR6mDqedUS4j-QtYwq7DcYNjP6PtvY6XIqsQDCr_JEBt5mapri38XlJ797YSwKUpnPTrgJ9wdhdDG6Q2IfHDziBou_RVDnk8NVO2prwu2Gudoy7iFRW9vND20JjToqKeb0wZJ8sARvW-X8nu4p2zT6Xcduue2p54tld9NOXxYPrauPEvMy7IbkNzhS8dWg', detailUrl: '../solutions/Solutions.html#agricultural' },
+      { cat: 'agricultural', name: 'Agricultural Solar System', model: 'AS-AG-SYS-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBDr18Cu6FIsic31cVWZlrIaAJLHpke0YIctzs7CcJlvZMpx5qPIWIYZ0momAbaCFJoC37D8k3YEajsGVkRwF8NEVGKfi3WvE_19ipi-Y3aPtaRSYzSE40xb1GDZjsjPcg57SLpWO56ITVhbLIyGmgLinmDKXfn5FNR0DYxq3m2ZdjY-VOilxeM0ykwhlOdFBBayCzcKvyv4YPU--nw752QA1tqlTdqiZk7XI1wvRj8P8XZuwhf88tMTCOdj1koYS4', detailUrl: '../solutions/Solutions.html#agricultural' },
+      { cat: 'agricultural', name: 'Solar Tube Well System', model: 'AS-AG-TW-SERIES', power: 'Spec Placeholder', eff: 'Datasheet TBD', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBDr18Cu6FIsic31cVWZlrIaAJLHpke0YIctzs7CcJlvZMpx5qPIWIYZ0momAbaCFJoC37D8k3YEajsGVkRwF8NEVGKfi3WvE_19ipi-Y3aPtaRSYzSE40xb1GDZjsjPcg57SLpWO56ITVhbLIyGmgLinmDKXfn5FNR0DYxq3m2ZdjY-VOilxeM0ykwhlOdFBBayCzcKvyv4YPU--nw752QA1tqlTdqiZk7XI1wvRj8P8XZuwhf88tMTCOdj1koYS4', detailUrl: '../solutions/Solutions.html#agricultural' },
+    ];
+
+    let activeCat = 'all';
+    const grid = document.getElementById('product-grid');
+    const noMsg = document.getElementById('no-products-msg');
+    const searchInput = document.getElementById('product-search');
+    const catTabs = document.querySelectorAll('.cat-tab');
+
+    function renderProducts() {
+      const q = (searchInput.value || '').trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        const matchCat = activeCat === 'all' || p.cat === activeCat;
+        const matchQuery = !q || p.name.toLowerCase().includes(q) || p.model.toLowerCase().includes(q) || p.cat.toLowerCase().includes(q);
+        return matchCat && matchQuery;
+      });
+
+      grid.innerHTML = '';
+      if (filtered.length === 0) {
+        noMsg.classList.remove('hidden');
+        return;
+      }
+      noMsg.classList.add('hidden');
+
+      filtered.forEach(p => {
+        const card = document.createElement('article');
+        card.setAttribute('data-component-id', 'card-action');
+        card.setAttribute('data-component-type', 'card');
+        card.setAttribute('data-component-variant', 'action');
+        card.className = 'flex flex-col justify-between bg-light-surface border border-light-outline-variant rounded-md overflow-hidden hover:border-light-tertiary transition-colors';
+        card.innerHTML = `
+          <div>
+            <img src="${p.img}" alt="${p.name}" class="w-full h-48 object-cover border-b border-light-outline-variant">
+            <header class="p-5 pb-3">
+              <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-tertiary uppercase">${p.model}</span>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface mt-1">${p.name}</h2>
+            </header>
+          </div>
+          <div>
+            <div class="px-5 py-3 flex items-center justify-between border-y border-light-outline-variant bg-light-surface-container-low">
+              <div>
+                <span class="font-label text-label-sm text-light-on-surface-variant block">Power Rating</span>
+                <span class="font-mono text-mono-sm text-light-on-surface">${p.power}</span>
+              </div>
+              <div class="text-right">
+                <span class="font-label text-label-sm text-light-on-surface-variant block">Efficiency</span>
+                <span class="font-mono text-mono-sm text-light-on-surface">${p.eff}</span>
+              </div>
+            </div>
+            <footer class="p-5 flex gap-3">
+              <a href="${p.detailUrl}" class="flex-1 text-center px-3 py-2.5 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low font-label text-label-md uppercase">View Details</a>
+              <a href="../contact/Contact.html" class="flex-1 text-center px-3 py-2.5 rounded-sm bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-label-md uppercase">Request a Quote</a>
+            </footer>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    catTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        activeCat = tab.getAttribute('data-cat');
+        catTabs.forEach(t => {
+          t.classList.remove('bg-light-primary', 'text-light-on-primary');
+          t.classList.add('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        });
+        tab.classList.add('bg-light-primary', 'text-light-on-primary');
+        tab.classList.remove('bg-light-surface', 'border', 'border-light-outline-variant', 'text-light-on-surface');
+        renderProducts();
+      });
+    });
+
+    searchInput.addEventListener('input', renderProducts);
+    renderProducts();
+
+    const mobileToggle = document.getElementById('mobile-menu-toggle');
+    const mobileDrawer = document.getElementById('mobile-nav-drawer');
+    if (mobileToggle && mobileDrawer) {
+      mobileToggle.addEventListener('click', () => {
+        const isOpen = !mobileDrawer.hasAttribute('hidden');
+        mobileDrawer.toggleAttribute('hidden', isOpen);
+        mobileToggle.setAttribute('aria-expanded', String(!isOpen));
+      });
+    }
+  </script>
+
+
+</body></html>
